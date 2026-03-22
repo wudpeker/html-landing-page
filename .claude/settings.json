@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git -C /Users/vlad/.claude/skills/html-landing-page log --oneline -5)",
+      "Bash(git add:*)"
+    ]
+  }
+}
